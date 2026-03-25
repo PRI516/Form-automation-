@@ -1,0 +1,1836 @@
+{
+    "title": "Recording 2/28/2026 at 12:37:06 PM",
+    "steps": [
+        {
+            "type": "setViewport",
+            "width": 1264,
+            "height": 281,
+            "deviceScaleFactor": 1,
+            "isMobile": false,
+            "hasTouch": false,
+            "isLandscape": false
+        },
+        {
+            "type": "navigate",
+            "url": "https://noteforms.com/forms/398e205c-d313-429b-839a-8b9ecacc1692",
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "https://noteforms.com/forms/398e205c-d313-429b-839a-8b9ecacc1692",
+                    "title": "Univive - Application Form (Sandeep) - NoteForms"
+                }
+            ]
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/FIRST NAME"
+                ],
+                [
+                    "#\\34 84a8b91-2941-4876-a91c-6ba90c8391ca"
+                ],
+                [
+                    "xpath///*[@id=\"484a8b91-2941-4876-a91c-6ba90c8391ca\"]"
+                ],
+                [
+                    "pierce/#\\34 84a8b91-2941-4876-a91c-6ba90c8391ca"
+                ]
+            ],
+            "offsetY": 26.6875,
+            "offsetX": 125.83331298828125
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "CapsLock"
+        },
+        {
+            "type": "keyUp",
+            "key": "CapsLock",
+            "target": "main"
+        },
+        {
+            "type": "change",
+            "value": "S",
+            "selectors": [
+                [
+                    "aria/FIRST NAME"
+                ],
+                [
+                    "#\\34 84a8b91-2941-4876-a91c-6ba90c8391ca"
+                ],
+                [
+                    "xpath///*[@id=\"484a8b91-2941-4876-a91c-6ba90c8391ca\"]"
+                ],
+                [
+                    "pierce/#\\34 84a8b91-2941-4876-a91c-6ba90c8391ca"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "CapsLock"
+        },
+        {
+            "type": "keyUp",
+            "key": "CapsLock",
+            "target": "main"
+        },
+        {
+            "type": "change",
+            "value": "Sibendu",
+            "selectors": [
+                [
+                    "aria/FIRST NAME"
+                ],
+                [
+                    "#\\34 84a8b91-2941-4876-a91c-6ba90c8391ca"
+                ],
+                [
+                    "xpath///*[@id=\"484a8b91-2941-4876-a91c-6ba90c8391ca\"]"
+                ],
+                [
+                    "pierce/#\\34 84a8b91-2941-4876-a91c-6ba90c8391ca"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "Control"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "a"
+        },
+        {
+            "type": "keyUp",
+            "key": "a",
+            "target": "main"
+        },
+        {
+            "type": "keyUp",
+            "key": "Control",
+            "target": "main"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "CapsLock"
+        },
+        {
+            "type": "keyUp",
+            "key": "CapsLock",
+            "target": "main"
+        },
+        {
+            "type": "change",
+            "value": "A",
+            "selectors": [
+                [
+                    "aria/FIRST NAME"
+                ],
+                [
+                    "#\\34 84a8b91-2941-4876-a91c-6ba90c8391ca"
+                ],
+                [
+                    "xpath///*[@id=\"484a8b91-2941-4876-a91c-6ba90c8391ca\"]"
+                ],
+                [
+                    "pierce/#\\34 84a8b91-2941-4876-a91c-6ba90c8391ca"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "CapsLock"
+        },
+        {
+            "type": "keyUp",
+            "key": "CapsLock",
+            "target": "main"
+        },
+        {
+            "type": "change",
+            "value": "Adam",
+            "selectors": [
+                [
+                    "aria/FIRST NAME"
+                ],
+                [
+                    "#\\34 84a8b91-2941-4876-a91c-6ba90c8391ca"
+                ],
+                [
+                    "xpath///*[@id=\"484a8b91-2941-4876-a91c-6ba90c8391ca\"]"
+                ],
+                [
+                    "pierce/#\\34 84a8b91-2941-4876-a91c-6ba90c8391ca"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "Tab"
+        },
+        {
+            "type": "keyUp",
+            "key": "Tab",
+            "target": "main"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "CapsLock"
+        },
+        {
+            "type": "keyUp",
+            "key": "CapsLock",
+            "target": "main"
+        },
+        {
+            "type": "change",
+            "value": "B",
+            "selectors": [
+                [
+                    "aria/LAST NAME"
+                ],
+                [
+                    "#\\30 1f4dab1-c545-4f3d-9d9e-38abc52e7c7c"
+                ],
+                [
+                    "xpath///*[@id=\"01f4dab1-c545-4f3d-9d9e-38abc52e7c7c\"]"
+                ],
+                [
+                    "pierce/#\\30 1f4dab1-c545-4f3d-9d9e-38abc52e7c7c"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "CapsLock"
+        },
+        {
+            "type": "keyUp",
+            "key": "b",
+            "target": "main"
+        },
+        {
+            "type": "keyUp",
+            "key": "CapsLock",
+            "target": "main"
+        },
+        {
+            "type": "change",
+            "value": "Bridge",
+            "selectors": [
+                [
+                    "aria/LAST NAME"
+                ],
+                [
+                    "#\\30 1f4dab1-c545-4f3d-9d9e-38abc52e7c7c"
+                ],
+                [
+                    "xpath///*[@id=\"01f4dab1-c545-4f3d-9d9e-38abc52e7c7c\"]"
+                ],
+                [
+                    "pierce/#\\30 1f4dab1-c545-4f3d-9d9e-38abc52e7c7c"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "Tab"
+        },
+        {
+            "type": "keyUp",
+            "key": "Tab",
+            "target": "main"
+        },
+        {
+            "type": "change",
+            "value": "adam@xxx.com",
+            "selectors": [
+                [
+                    "aria/STUDENT EMAIL"
+                ],
+                [
+                    "#\\31 f3a97ed-da78-4ef5-a925-d58599640cfa"
+                ],
+                [
+                    "xpath///*[@id=\"1f3a97ed-da78-4ef5-a925-d58599640cfa\"]"
+                ],
+                [
+                    "pierce/#\\31 f3a97ed-da78-4ef5-a925-d58599640cfa"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "Tab"
+        },
+        {
+            "type": "keyUp",
+            "key": "Tab",
+            "target": "main"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "Tab"
+        },
+        {
+            "type": "keyUp",
+            "key": "Tab",
+            "target": "main"
+        },
+        {
+            "type": "change",
+            "value": "9876543210",
+            "selectors": [
+                [
+                    "aria/Students phone number"
+                ],
+                [
+                    "div:nth-of-type(59) input"
+                ],
+                [
+                    "xpath///*[@id=\"5f12a991-f56b-4f2a-8783-f3048f4c4103\"]/input"
+                ],
+                [
+                    "pierce/div:nth-of-type(59) input"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "Tab"
+        },
+        {
+            "type": "keyUp",
+            "key": "Tab",
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div:nth-of-type(60) div.ltr-only\\:pr-6"
+                ],
+                [
+                    "xpath///*[@id=\"block-aYAP\"]/div/div[1]/div/div/div/button/div[1]"
+                ],
+                [
+                    "pierce/div:nth-of-type(60) div.ltr-only\\:pr-6"
+                ]
+            ],
+            "offsetY": 14.708328247070312,
+            "offsetX": 97.16665649414062
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "CapsLock"
+        },
+        {
+            "type": "keyUp",
+            "key": "CapsLock",
+            "target": "main"
+        },
+        {
+            "type": "change",
+            "value": "I",
+            "selectors": [
+                [
+                    "aria/Search"
+                ],
+                [
+                    "div:nth-of-type(4) input"
+                ],
+                [
+                    "xpath///*[@id=\"reka-popover-content-v-0-0-0-4-0\"]/div/div[1]/input"
+                ],
+                [
+                    "pierce/div:nth-of-type(4) input"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "CapsLock"
+        },
+        {
+            "type": "keyUp",
+            "key": "CapsLock",
+            "target": "main"
+        },
+        {
+            "type": "change",
+            "value": "Indian",
+            "selectors": [
+                [
+                    "aria/Search"
+                ],
+                [
+                    "div:nth-of-type(4) input"
+                ],
+                [
+                    "xpath///*[@id=\"reka-popover-content-v-0-0-0-4-0\"]/div/div[1]/input"
+                ],
+                [
+                    "pierce/div:nth-of-type(4) input"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Indian",
+                    "aria/[role=\"paragraph\"]"
+                ],
+                [
+                    "#option-0 p"
+                ],
+                [
+                    "xpath///*[@id=\"option-0\"]/span/p"
+                ],
+                [
+                    "pierce/#option-0 p"
+                ]
+            ],
+            "offsetY": 12.666664123535156,
+            "offsetX": 81
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div:nth-of-type(61) div.ltr-only\\:pr-6 > div"
+                ],
+                [
+                    "xpath///*[@id=\"block-~%3D%5BS\"]/div/div[1]/div/div/div/button/div[1]/div"
+                ],
+                [
+                    "pierce/div:nth-of-type(61) div.ltr-only\\:pr-6 > div"
+                ]
+            ],
+            "offsetY": 12.708328247070312,
+            "offsetX": 59
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Male",
+                    "aria/[role=\"paragraph\"]"
+                ],
+                [
+                    "#option-0 p"
+                ],
+                [
+                    "xpath///*[@id=\"option-0\"]/span/p"
+                ],
+                [
+                    "pierce/#option-0 p"
+                ],
+                [
+                    "text/Male"
+                ]
+            ],
+            "offsetY": 6.666664123535156,
+            "offsetX": 21.33331298828125
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/India - Andhra Pradesh"
+                ],
+                [
+                    "div:nth-of-type(63) button"
+                ],
+                [
+                    "xpath///*[@id=\"block-R%7C%3E%5B\"]/div/div[1]/div/div/div/button"
+                ],
+                [
+                    "pierce/div:nth-of-type(63) button"
+                ]
+            ],
+            "offsetY": 5.71875,
+            "offsetX": 216.16665649414062
+        },
+        {
+            "type": "change",
+            "value": "west",
+            "selectors": [
+                [
+                    "aria/Search"
+                ],
+                [
+                    "div:nth-of-type(4) input"
+                ],
+                [
+                    "xpath///*[@id=\"reka-popover-content-v-0-0-0-6-0\"]/div/div[1]/input"
+                ],
+                [
+                    "pierce/div:nth-of-type(4) input"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/India - West Bengal",
+                    "aria/[role=\"paragraph\"]"
+                ],
+                [
+                    "#option-1 p"
+                ],
+                [
+                    "xpath///*[@id=\"option-1\"]/span/p"
+                ],
+                [
+                    "pierce/#option-1 p"
+                ],
+                [
+                    "text/India - West"
+                ]
+            ],
+            "offsetY": 15.666664123535156,
+            "offsetX": 124
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Sept-Oct 2026"
+                ],
+                [
+                    "div:nth-of-type(65) button"
+                ],
+                [
+                    "xpath///*[@id=\"block-Ra%5E%40\"]/div/div[1]/div/div/div/button"
+                ],
+                [
+                    "pierce/div:nth-of-type(65) button"
+                ]
+            ],
+            "offsetY": 38.729164123535156,
+            "offsetX": 84.16665649414062
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/May-June 2026",
+                    "aria/[role=\"paragraph\"]"
+                ],
+                [
+                    "#option-0 p"
+                ],
+                [
+                    "xpath///*[@id=\"option-0\"]/span/p"
+                ],
+                [
+                    "pierce/#option-0 p"
+                ],
+                [
+                    "text/May-June 2026"
+                ]
+            ],
+            "offsetY": 12.333328247070312,
+            "offsetX": 62
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div:nth-of-type(66) div.ltr-only\\:pr-6 > div > div > div"
+                ],
+                [
+                    "xpath///*[@id=\"block-lODA\"]/div/div[1]/div/div/div/button/div[1]/div/div/div"
+                ],
+                [
+                    "pierce/div:nth-of-type(66) div.ltr-only\\:pr-6 > div > div > div"
+                ],
+                [
+                    "text/UK - University"
+                ]
+            ],
+            "offsetY": 12.729156494140625,
+            "offsetX": 46
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/[role=\"option\"]",
+                    "aria/[role=\"paragraph\"]"
+                ],
+                [
+                    "p"
+                ],
+                [
+                    "xpath///*[@id=\"option-0\"]/span/p"
+                ],
+                [
+                    "pierce/p"
+                ]
+            ],
+            "offsetY": 37.33332824707031,
+            "offsetX": 29.33331298828125
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div:nth-of-type(67) div.ltr-only\\:pr-6"
+                ],
+                [
+                    "xpath///*[@id=\"block-%5EknQ\"]/div/div[1]/div/div/div/button/div[1]"
+                ],
+                [
+                    "pierce/div:nth-of-type(67) div.ltr-only\\:pr-6"
+                ]
+            ],
+            "offsetY": 18.40625,
+            "offsetX": 252.16665649414062
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Birmingham",
+                    "aria/[role=\"paragraph\"]"
+                ],
+                [
+                    "#option-1 p"
+                ],
+                [
+                    "xpath///*[@id=\"option-1\"]/span/p"
+                ],
+                [
+                    "pierce/#option-1 p"
+                ],
+                [
+                    "text/Birmingham"
+                ]
+            ],
+            "offsetY": 12,
+            "offsetX": 106
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div:nth-of-type(68) div.ltr-only\\:pr-6 > div > div > div"
+                ],
+                [
+                    "xpath///*[@id=\"block-%3ANxy\"]/div/div[1]/div/div/div/button/div[1]/div/div/div"
+                ],
+                [
+                    "pierce/div:nth-of-type(68) div.ltr-only\\:pr-6 > div > div > div"
+                ],
+                [
+                    "text/Postgraduate"
+                ]
+            ],
+            "offsetY": 16.083328247070312,
+            "offsetX": 119.16665649414062
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Undergraduate",
+                    "aria/[role=\"paragraph\"]"
+                ],
+                [
+                    "#option-1 p"
+                ],
+                [
+                    "xpath///*[@id=\"option-1\"]/span/p"
+                ],
+                [
+                    "pierce/#option-1 p"
+                ]
+            ],
+            "offsetY": 14,
+            "offsetX": 96
+        },
+        {
+            "type": "doubleClick",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/COURSE NAME"
+                ],
+                [
+                    "#cddc657e-72f0-41bd-a32c-87fb137131a8"
+                ],
+                [
+                    "xpath///*[@id=\"cddc657e-72f0-41bd-a32c-87fb137131a8\"]"
+                ],
+                [
+                    "pierce/#cddc657e-72f0-41bd-a32c-87fb137131a8"
+                ],
+                [
+                    "text/Masters in Computer"
+                ]
+            ],
+            "offsetY": 10.75,
+            "offsetX": 43.6666259765625
+        },
+        {
+            "type": "change",
+            "value": "Bin Computer Science",
+            "selectors": [
+                [
+                    "aria/COURSE NAME"
+                ],
+                [
+                    "#cddc657e-72f0-41bd-a32c-87fb137131a8"
+                ],
+                [
+                    "xpath///*[@id=\"cddc657e-72f0-41bd-a32c-87fb137131a8\"]"
+                ],
+                [
+                    "pierce/#cddc657e-72f0-41bd-a32c-87fb137131a8"
+                ],
+                [
+                    "text/Masters in Computer"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "CapsLock"
+        },
+        {
+            "type": "keyUp",
+            "key": "CapsLock",
+            "target": "main"
+        },
+        {
+            "type": "change",
+            "value": "Bsc in Computer Science",
+            "selectors": [
+                [
+                    "aria/COURSE NAME"
+                ],
+                [
+                    "#cddc657e-72f0-41bd-a32c-87fb137131a8"
+                ],
+                [
+                    "xpath///*[@id=\"cddc657e-72f0-41bd-a32c-87fb137131a8\"]"
+                ],
+                [
+                    "pierce/#cddc657e-72f0-41bd-a32c-87fb137131a8"
+                ],
+                [
+                    "text/Masters in Computer"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "Shift"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "ArrowRight"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "ArrowRight"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "ArrowRight"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "ArrowRight"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "ArrowRight"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "ArrowRight"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "ArrowRight"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "ArrowRight"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "ArrowRight"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "ArrowRight"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "ArrowRight"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "ArrowRight"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "ArrowRight"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "ArrowRight"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "ArrowRight"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "ArrowRight"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "ArrowRight"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "ArrowRight"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "ArrowRight"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "ArrowRight"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "ArrowRight"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "ArrowRight"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "ArrowRight"
+        },
+        {
+            "type": "keyUp",
+            "key": "ArrowRight",
+            "target": "main"
+        },
+        {
+            "type": "keyUp",
+            "key": "Shift",
+            "target": "main"
+        },
+        {
+            "type": "change",
+            "value": "Bsc in C",
+            "selectors": [
+                [
+                    "aria/COURSE NAME"
+                ],
+                [
+                    "#cddc657e-72f0-41bd-a32c-87fb137131a8"
+                ],
+                [
+                    "xpath///*[@id=\"cddc657e-72f0-41bd-a32c-87fb137131a8\"]"
+                ],
+                [
+                    "pierce/#cddc657e-72f0-41bd-a32c-87fb137131a8"
+                ],
+                [
+                    "text/Masters in Computer"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "CapsLock"
+        },
+        {
+            "type": "keyUp",
+            "key": "CapsLock",
+            "target": "main"
+        },
+        {
+            "type": "change",
+            "value": "Bsc in Computer S",
+            "selectors": [
+                [
+                    "aria/COURSE NAME"
+                ],
+                [
+                    "#cddc657e-72f0-41bd-a32c-87fb137131a8"
+                ],
+                [
+                    "xpath///*[@id=\"cddc657e-72f0-41bd-a32c-87fb137131a8\"]"
+                ],
+                [
+                    "pierce/#cddc657e-72f0-41bd-a32c-87fb137131a8"
+                ],
+                [
+                    "text/Masters in Computer"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "CapsLock"
+        },
+        {
+            "type": "keyUp",
+            "key": "CapsLock",
+            "target": "main"
+        },
+        {
+            "type": "change",
+            "value": "Bsc in Computer Science",
+            "selectors": [
+                [
+                    "aria/COURSE NAME"
+                ],
+                [
+                    "#cddc657e-72f0-41bd-a32c-87fb137131a8"
+                ],
+                [
+                    "xpath///*[@id=\"cddc657e-72f0-41bd-a32c-87fb137131a8\"]"
+                ],
+                [
+                    "pierce/#cddc657e-72f0-41bd-a32c-87fb137131a8"
+                ],
+                [
+                    "text/Masters in Computer"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div:nth-of-type(70) div.ltr-only\\:pr-6"
+                ],
+                [
+                    "xpath///*[@id=\"block-~~%7Cd\"]/div/div[1]/div/div/div/button/div[1]"
+                ],
+                [
+                    "pierce/div:nth-of-type(70) div.ltr-only\\:pr-6"
+                ]
+            ],
+            "offsetY": 13.760414123535156,
+            "offsetX": 257.1666564941406
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Parents/Legal Guardian",
+                    "aria/[role=\"paragraph\"]"
+                ],
+                [
+                    "#option-1 p"
+                ],
+                [
+                    "xpath///*[@id=\"option-1\"]/span/p"
+                ],
+                [
+                    "pierce/#option-1 p"
+                ],
+                [
+                    "text/Parents/Legal"
+                ]
+            ],
+            "offsetY": 21.666656494140625,
+            "offsetX": 124
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div:nth-of-type(71) div.ltr-only\\:pr-6"
+                ],
+                [
+                    "xpath///*[@id=\"block-Uo%7CH\"]/div/div[1]/div/div/div/button/div[1]"
+                ],
+                [
+                    "pierce/div:nth-of-type(71) div.ltr-only\\:pr-6"
+                ]
+            ],
+            "offsetY": 7.4375,
+            "offsetX": 121.16665649414062
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/No[role=\"option\"]"
+                ],
+                [
+                    "#option-1"
+                ],
+                [
+                    "xpath///*[@id=\"option-1\"]"
+                ],
+                [
+                    "pierce/#option-1"
+                ]
+            ],
+            "offsetY": 30,
+            "offsetX": 72
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div:nth-of-type(73) div.ltr-only\\:pr-6"
+                ],
+                [
+                    "xpath///*[@id=\"block-vrB%3F\"]/div/div[1]/div/div/div/button/div[1]"
+                ],
+                [
+                    "pierce/div:nth-of-type(73) div.ltr-only\\:pr-6"
+                ]
+            ],
+            "offsetY": 5.1145782470703125,
+            "offsetX": 81.16665649414062
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/No[role=\"option\"]",
+                    "aria/[role=\"paragraph\"]"
+                ],
+                [
+                    "#option-1 p"
+                ],
+                [
+                    "xpath///*[@id=\"option-1\"]/span/p"
+                ],
+                [
+                    "pierce/#option-1 p"
+                ]
+            ],
+            "offsetY": 13.666656494140625,
+            "offsetX": 40
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div:nth-of-type(74) div.ltr-only\\:pr-6 > div"
+                ],
+                [
+                    "xpath///*[@id=\"block-AMia\"]/div/div[1]/div/div/div/button/div[1]/div"
+                ],
+                [
+                    "pierce/div:nth-of-type(74) div.ltr-only\\:pr-6 > div"
+                ]
+            ],
+            "offsetY": 20.791656494140625,
+            "offsetX": 43.166656494140625
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/No[role=\"option\"]",
+                    "aria/[role=\"paragraph\"]"
+                ],
+                [
+                    "#option-1 p"
+                ],
+                [
+                    "xpath///*[@id=\"option-1\"]/span/p"
+                ],
+                [
+                    "pierce/#option-1 p"
+                ]
+            ],
+            "offsetY": 23.666656494140625,
+            "offsetX": 42
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Next"
+                ],
+                [
+                    "div.justify-center > button"
+                ],
+                [
+                    "xpath///*[@id=\"public-form\"]/div/div/form/div/div[2]/button"
+                ],
+                [
+                    "pierce/div.justify-center > button"
+                ],
+                [
+                    "text/Next"
+                ]
+            ],
+            "offsetY": 5.791656494140625,
+            "offsetX": 53.11456298828125
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/AGENCY NAME"
+                ],
+                [
+                    "#\\32 838596e-dde1-4d72-bc92-9a5bd6e8ccfb"
+                ],
+                [
+                    "xpath///*[@id=\"2838596e-dde1-4d72-bc92-9a5bd6e8ccfb\"]"
+                ],
+                [
+                    "pierce/#\\32 838596e-dde1-4d72-bc92-9a5bd6e8ccfb"
+                ]
+            ],
+            "offsetY": 3.354156494140625,
+            "offsetX": 151.83331298828125
+        },
+        {
+            "type": "change",
+            "value": "xxx consultancy",
+            "selectors": [
+                [
+                    "aria/AGENCY NAME"
+                ],
+                [
+                    "#\\32 838596e-dde1-4d72-bc92-9a5bd6e8ccfb"
+                ],
+                [
+                    "xpath///*[@id=\"2838596e-dde1-4d72-bc92-9a5bd6e8ccfb\"]"
+                ],
+                [
+                    "pierce/#\\32 838596e-dde1-4d72-bc92-9a5bd6e8ccfb"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/EMAIL"
+                ],
+                [
+                    "#\\37 2cc4e4d-4a5e-4c17-bde6-bb05a2a085bc"
+                ],
+                [
+                    "xpath///*[@id=\"72cc4e4d-4a5e-4c17-bde6-bb05a2a085bc\"]"
+                ],
+                [
+                    "pierce/#\\37 2cc4e4d-4a5e-4c17-bde6-bb05a2a085bc"
+                ]
+            ],
+            "offsetY": 2.03125,
+            "offsetX": 83.83331298828125
+        },
+        {
+            "type": "change",
+            "value": "xxx@",
+            "selectors": [
+                [
+                    "aria/EMAIL"
+                ],
+                [
+                    "#\\37 2cc4e4d-4a5e-4c17-bde6-bb05a2a085bc"
+                ],
+                [
+                    "xpath///*[@id=\"72cc4e4d-4a5e-4c17-bde6-bb05a2a085bc\"]"
+                ],
+                [
+                    "pierce/#\\37 2cc4e4d-4a5e-4c17-bde6-bb05a2a085bc"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "keyUp",
+            "key": "2",
+            "target": "main"
+        },
+        {
+            "type": "change",
+            "value": "xxx@gmail.com",
+            "selectors": [
+                [
+                    "aria/EMAIL"
+                ],
+                [
+                    "#\\37 2cc4e4d-4a5e-4c17-bde6-bb05a2a085bc"
+                ],
+                [
+                    "xpath///*[@id=\"72cc4e4d-4a5e-4c17-bde6-bb05a2a085bc\"]"
+                ],
+                [
+                    "pierce/#\\37 2cc4e4d-4a5e-4c17-bde6-bb05a2a085bc"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/CONTACT NUMBER"
+                ],
+                [
+                    "#ab1668f7-3d8e-4a75-9e49-1740cbfc9136"
+                ],
+                [
+                    "xpath///*[@id=\"ab1668f7-3d8e-4a75-9e49-1740cbfc9136\"]"
+                ],
+                [
+                    "pierce/#ab1668f7-3d8e-4a75-9e49-1740cbfc9136"
+                ]
+            ],
+            "offsetY": 34.03125,
+            "offsetX": 55.6666259765625
+        },
+        {
+            "type": "change",
+            "value": "9876543210",
+            "selectors": [
+                [
+                    "aria/CONTACT NUMBER"
+                ],
+                [
+                    "#ab1668f7-3d8e-4a75-9e49-1740cbfc9136"
+                ],
+                [
+                    "xpath///*[@id=\"ab1668f7-3d8e-4a75-9e49-1740cbfc9136\"]"
+                ],
+                [
+                    "pierce/#ab1668f7-3d8e-4a75-9e49-1740cbfc9136"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Next"
+                ],
+                [
+                    "button:nth-of-type(2)"
+                ],
+                [
+                    "xpath///*[@id=\"public-form\"]/div/div/form/div/div[2]/button[2]"
+                ],
+                [
+                    "pierce/button:nth-of-type(2)"
+                ],
+                [
+                    "text/Next"
+                ]
+            ],
+            "offsetY": 17.833328247070312,
+            "offsetX": 54.52081298828125
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div.form-group > div > div:nth-of-type(2) div.ltr-only\\:pr-6"
+                ],
+                [
+                    "xpath///*[@id=\"block-N%5D%7Bl\"]/div/div[1]/div/div/div/button/div[1]"
+                ],
+                [
+                    "pierce/div.form-group > div > div:nth-of-type(2) div.ltr-only\\:pr-6"
+                ]
+            ],
+            "offsetY": 7.6770782470703125,
+            "offsetX": 233.16665649414062
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Yes",
+                    "aria/[role=\"paragraph\"]"
+                ],
+                [
+                    "#option-0 p"
+                ],
+                [
+                    "xpath///*[@id=\"option-0\"]/span/p"
+                ],
+                [
+                    "pierce/#option-0 p"
+                ],
+                [
+                    "text/Yes"
+                ]
+            ],
+            "offsetY": 3.3333282470703125,
+            "offsetX": 150
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/PASSPORT NUMBER"
+                ],
+                [
+                    "#\\32 92319cf-0261-499e-b49f-c51d97b36757"
+                ],
+                [
+                    "xpath///*[@id=\"292319cf-0261-499e-b49f-c51d97b36757\"]"
+                ],
+                [
+                    "pierce/#\\32 92319cf-0261-499e-b49f-c51d97b36757"
+                ]
+            ],
+            "offsetY": 26.020832061767578,
+            "offsetX": 118.83331298828125
+        },
+        {
+            "type": "change",
+            "value": "xxx12345",
+            "selectors": [
+                [
+                    "aria/PASSPORT NUMBER"
+                ],
+                [
+                    "#\\32 92319cf-0261-499e-b49f-c51d97b36757"
+                ],
+                [
+                    "xpath///*[@id=\"292319cf-0261-499e-b49f-c51d97b36757\"]"
+                ],
+                [
+                    "pierce/#\\32 92319cf-0261-499e-b49f-c51d97b36757"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/PREVIOUS INSTITUTION NAME"
+                ],
+                [
+                    "#\\36 6bf69d7-195d-4728-950f-487ba5692d63"
+                ],
+                [
+                    "xpath///*[@id=\"66bf69d7-195d-4728-950f-487ba5692d63\"]"
+                ],
+                [
+                    "pierce/#\\36 6bf69d7-195d-4728-950f-487ba5692d63"
+                ]
+            ],
+            "offsetY": 15.697914123535156,
+            "offsetX": 91.83331298828125
+        },
+        {
+            "type": "change",
+            "value": "abc",
+            "selectors": [
+                [
+                    "aria/PREVIOUS INSTITUTION NAME"
+                ],
+                [
+                    "#\\36 6bf69d7-195d-4728-950f-487ba5692d63"
+                ],
+                [
+                    "xpath///*[@id=\"66bf69d7-195d-4728-950f-487ba5692d63\"]"
+                ],
+                [
+                    "pierce/#\\36 6bf69d7-195d-4728-950f-487ba5692d63"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "Tab"
+        },
+        {
+            "type": "keyUp",
+            "key": "Tab",
+            "target": "main"
+        },
+        {
+            "type": "change",
+            "value": "btech",
+            "selectors": [
+                [
+                    "aria/QUALIFICATION"
+                ],
+                [
+                    "#\\37 82f81e1-48ed-4f0f-995d-1c4c4424b4a2"
+                ],
+                [
+                    "xpath///*[@id=\"782f81e1-48ed-4f0f-995d-1c4c4424b4a2\"]"
+                ],
+                [
+                    "pierce/#\\37 82f81e1-48ed-4f0f-995d-1c4c4424b4a2"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/QUALIFICATION COMPLETED YEAR"
+                ],
+                [
+                    "#eac58583-7efe-4df9-8f05-62801f8f3134"
+                ],
+                [
+                    "xpath///*[@id=\"eac58583-7efe-4df9-8f05-62801f8f3134\"]"
+                ],
+                [
+                    "pierce/#eac58583-7efe-4df9-8f05-62801f8f3134"
+                ]
+            ],
+            "offsetY": 2.0520782470703125,
+            "offsetX": 71.83331298828125
+        },
+        {
+            "type": "change",
+            "value": "2024",
+            "selectors": [
+                [
+                    "aria/QUALIFICATION COMPLETED YEAR"
+                ],
+                [
+                    "#eac58583-7efe-4df9-8f05-62801f8f3134"
+                ],
+                [
+                    "xpath///*[@id=\"eac58583-7efe-4df9-8f05-62801f8f3134\"]"
+                ],
+                [
+                    "pierce/#eac58583-7efe-4df9-8f05-62801f8f3134"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#block-m\\%5CVN > div > div:nth-of-type(1) > div > div"
+                ],
+                [
+                    "xpath///*[@id=\"block-m%5CVN\"]/div/div[1]/div/div"
+                ],
+                [
+                    "pierce/#block-m\\%5CVN > div > div:nth-of-type(1) > div > div"
+                ]
+            ],
+            "offsetY": 39.729164123535156,
+            "offsetX": 140.83331298828125
+        },
+        {
+            "type": "change",
+            "value": "C:\\fakepath\\1745214449-Doc1.pdf",
+            "selectors": [
+                [
+                    "div:nth-of-type(7) input"
+                ],
+                [
+                    "xpath///*[@id=\"block-m%5CVN\"]/div/div[1]/div/div/div[1]/div/input"
+                ],
+                [
+                    "pierce/div:nth-of-type(7) input"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div:nth-of-type(8) p.mt-2"
+                ],
+                [
+                    "xpath///*[@id=\"block-cHk%7C\"]/div/div[1]/div/div/div[1]/div/p[1]"
+                ],
+                [
+                    "pierce/div:nth-of-type(8) p.mt-2"
+                ]
+            ],
+            "offsetY": 8.71875,
+            "offsetX": 111.2291259765625
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#block-cHk\\%7C > div > div:nth-of-type(1) > div > div > div.flex > div"
+                ],
+                [
+                    "xpath///*[@id=\"block-cHk%7C\"]/div/div[1]/div/div/div[1]/div"
+                ],
+                [
+                    "pierce/#block-cHk\\%7C > div > div:nth-of-type(1) > div > div > div.flex > div"
+                ]
+            ],
+            "offsetY": 26.71875,
+            "offsetX": 116.2291259765625
+        },
+        {
+            "type": "change",
+            "value": "C:\\fakepath\\1745214449-Doc1.pdf",
+            "selectors": [
+                [
+                    "div:nth-of-type(8) input"
+                ],
+                [
+                    "xpath///*[@id=\"block-cHk%7C\"]/div/div[1]/div/div/div[1]/div/input"
+                ],
+                [
+                    "pierce/div:nth-of-type(8) input"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "change",
+            "value": "C:\\fakepath\\1745214449-Doc1.pdf",
+            "selectors": [
+                [
+                    "div:nth-of-type(10) input"
+                ],
+                [
+                    "xpath///*[@id=\"block-tGG%7B\"]/div/div[1]/div/div/div[1]/div/input"
+                ],
+                [
+                    "pierce/div:nth-of-type(10) input"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "change",
+            "value": "C:\\fakepath\\1745214449-Doc1.pdf",
+            "selectors": [
+                [
+                    "div:nth-of-type(11) input"
+                ],
+                [
+                    "xpath///*[@id=\"block-Mcgg\"]/div/div[1]/div/div/div[1]/div/input"
+                ],
+                [
+                    "pierce/div:nth-of-type(11) input"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div:nth-of-type(12) div.cursor-pointer span"
+                ],
+                [
+                    "xpath///*[@id=\"block-P%7BB%5B\"]/div/div[1]/div/div[1]/div[1]/div/div/span"
+                ],
+                [
+                    "pierce/div:nth-of-type(12) div.cursor-pointer span"
+                ]
+            ],
+            "offsetY": 14.739578247070312,
+            "offsetX": 7.75
+        },
+        {
+            "type": "change",
+            "value": "C:\\fakepath\\1745214449-Doc1.pdf",
+            "selectors": [
+                [
+                    "div:nth-of-type(12) input"
+                ],
+                [
+                    "xpath///*[@id=\"block-P%7BB%5B\"]/div/div[1]/div/div[1]/div[1]/div/input"
+                ],
+                [
+                    "pierce/div:nth-of-type(12) input"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div:nth-of-type(15) button"
+                ],
+                [
+                    "xpath///*[@id=\"block-VK%3Fh\"]/div/div[1]/div/div/div/button"
+                ],
+                [
+                    "pierce/div:nth-of-type(15) button"
+                ]
+            ],
+            "offsetY": 1.5625,
+            "offsetX": 301.1666564941406
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/MOI - Medium of Instruction",
+                    "aria/[role=\"paragraph\"]"
+                ],
+                [
+                    "#option-0 p"
+                ],
+                [
+                    "xpath///*[@id=\"option-0\"]/span/p"
+                ],
+                [
+                    "pierce/#option-0 p"
+                ],
+                [
+                    "text/MOI - Medium"
+                ]
+            ],
+            "offsetY": 18,
+            "offsetX": 180
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div:nth-of-type(17) p.mt-1"
+                ],
+                [
+                    "xpath///*[@id=\"block-XgsZ\"]/div/div[1]/div/div/div[1]/div/p[2]"
+                ],
+                [
+                    "pierce/div:nth-of-type(17) p.mt-1"
+                ]
+            ],
+            "offsetY": 0.90625,
+            "offsetX": 88.3125
+        },
+        {
+            "type": "change",
+            "value": "C:\\fakepath\\1745214449-Doc1.pdf",
+            "selectors": [
+                [
+                    "div:nth-of-type(17) input"
+                ],
+                [
+                    "xpath///*[@id=\"block-XgsZ\"]/div/div[1]/div/div/div[1]/div/input"
+                ],
+                [
+                    "pierce/div:nth-of-type(17) input"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#block-Lk\\%40D > div > div:nth-of-type(1) > div > div > div.flex > div > div"
+                ],
+                [
+                    "xpath///*[@id=\"block-Lk%40D\"]/div/div[1]/div/div/div[1]/div/div"
+                ],
+                [
+                    "pierce/#block-Lk\\%40D > div > div:nth-of-type(1) > div > div > div.flex > div > div"
+                ]
+            ],
+            "offsetY": 16.90625,
+            "offsetX": 129.39581298828125
+        },
+        {
+            "type": "change",
+            "value": "C:\\fakepath\\1745214449-Doc1.pdf",
+            "selectors": [
+                [
+                    "div:nth-of-type(19) input"
+                ],
+                [
+                    "xpath///*[@id=\"block-Lk%40D\"]/div/div[1]/div/div/div[1]/div/input"
+                ],
+                [
+                    "pierce/div:nth-of-type(19) input"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Next"
+                ],
+                [
+                    "button:nth-of-type(2)"
+                ],
+                [
+                    "xpath///*[@id=\"public-form\"]/div/div/form/div/div[2]/button[2]"
+                ],
+                [
+                    "pierce/button:nth-of-type(2)"
+                ],
+                [
+                    "text/Next"
+                ]
+            ],
+            "offsetY": 23.927078247070312,
+            "offsetX": 66.52081298828125
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div.ltr-only\\:pr-6"
+                ],
+                [
+                    "xpath///*[@id=\"block-Wuyp\"]/div/div[1]/div/div/div/button/div[1]"
+                ],
+                [
+                    "pierce/div.ltr-only\\:pr-6"
+                ]
+            ],
+            "offsetY": 0.0208282470703125,
+            "offsetX": 219.16665649414062
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Accept",
+                    "aria/[role=\"paragraph\"]"
+                ],
+                [
+                    "div:nth-of-type(4) p"
+                ],
+                [
+                    "xpath///*[@id=\"option-0\"]/span/p"
+                ],
+                [
+                    "pierce/div:nth-of-type(4) p"
+                ]
+            ],
+            "offsetY": 5.666656494140625,
+            "offsetX": 110
+        }
+    ]
+}

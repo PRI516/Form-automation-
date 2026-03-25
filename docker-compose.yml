@@ -1,0 +1,29 @@
+name: applystack-backend
+services:
+  api:
+    build: .
+    container_name: applystack-api
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - ./temp_docs:/app/temp_docs
+    ipc: host
+    security_opt:
+      - seccomp:unconfined
+
+  worker:
+    build: .
+    restart: unless-stopped
+    command: python main.py
+    env_file:
+      - .env
+    volumes:
+      - ./temp_docs:/app/temp_docs
+    ipc: host
+    security_opt:
+      - seccomp:unconfined
+    deploy:
+      replicas: 3

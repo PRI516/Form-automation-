@@ -1,0 +1,18 @@
+{
+    "greenwich": {
+        "dropdown_strategy": "non_filtering",
+        "last_updated": "2026-02-14T00:00:00"
+    },
+    "wtsd": {
+        "dropdown_strategy": "non_filtering"
+    },
+    "dublin": {
+        "dropdown_strategy": "non_filtering"
+    },
+    "wtsdint": {
+        "dropdown_strategy": "non_filtering"
+    },
+    "ljmu": {
+        "dropdown_strategy": "non_filtering"
+    }
+}

@@ -1,0 +1,36 @@
+{
+  "page_1": {
+    "continue_to_step_2": "",
+    "year_1": "",
+    "1": "",
+    "first_name": "",
+    "lastname": "",
+    "pps_number": "",
+    "phone_number": "",
+    "please_select": "",
+    "email": "",
+    "mobile_phone_number": "",
+    "address_line_1": "",
+    "town_city": "",
+    "county": "",
+    "none": "",
+    "address_line_2": "",
+    "next_of_kin_name": "",
+    "next_of_kin_phone_number": "",
+    "continue_to_step_3": "",
+    "full_title_of_qualification": "",
+    "awarding_body": "",
+    "name_of_institution": "",
+    "date_awarded": "",
+    "2022": "",
+    "level_grade_awarded": "",
+    "length_of_programme": "",
+    "continue_to_step_4": "",
+    "continue_to_step_5": "",
+    "test": "",
+    "drag_drop_files": "",
+    "file_uploads": {
+      "file_1": ""
+    }
+  }
+}
